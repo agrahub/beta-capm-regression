@@ -64,7 +64,7 @@ Technical recruiters, hiring managers, quantitative finance beginners, finance s
 # 3. Demo / Screenshots
 
 - **Live Demo:** [https://betacap.yudaworks.com](https://betacap.yudaworks.com)
-- **Screenshots:** _[Placeholder — add dashboard screenshots after implementation]_
+- **Screenshots:** ![Dashboard Overview](docs/assets/overview.png)
 
 ---
 
